@@ -17,7 +17,7 @@ const gira=(s,i,d)=>{const e=est[i],a=e.ang,b=a+180,c=$('.corpo',s);e.ang=b;
  await Promise.race([troca(0),espera(2500)]);hero.classList.add('pronto');if(calmo)return;
  for(let n=1;;n=(n+1)%SERIES.length){await espera(5200);while(!visivel||document.hidden)await espera(400);await troca(n)}
 })();
-if(calmo)mural.remove();else{mural.src='assets/hero/mural'+suf+'.mp4';mural.play().catch(()=>{})}
+if(calmo)mural.remove();else{mural.src='assets/hero/mural'+suf+'.mp4?v=2';mural.play().catch(()=>{})}
 new IntersectionObserver(e=>{visivel=e[0].isIntersecting;if(!calmo)visivel?mural.play().catch(()=>{}):mural.pause()},{threshold:.1}).observe(hero);
 // topo
 const topo=$('[data-topo]'),flu=$('.flutua'),marcar=$('#marcar');
